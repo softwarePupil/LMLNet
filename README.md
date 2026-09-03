@@ -4,6 +4,7 @@ This repository provides the official implementation of **LMLNet**, a Language-G
 
 ## News
 
+- **2026-09-03**: We announce **DIOR2HRRSD**, a new dataset prepared for the experiments in this study. The dataset is available on [Baidu Netdisk](https://pan.baidu.com/s/165BOOvu5yW4Tcxnk6gaG7A?pwd=a1ey).
 - **2026-06-15**: Paper submitted.
 - **2026-06-15**: The project code and dataset samples have been uploaded to GitHub.
 - **2026-06-15**: The project code and dataset samples are available at the links below:
@@ -16,11 +17,11 @@ Cross-domain remote sensing object detection under the SDGOD setting is crucial 
 
 To address these issues, we propose **Language-Guided Manifold Learning Network (LMLNet)**, a Vision-Language Model (VLM) framework for cross-domain generalizable object detection in remote sensing. LMLNet introduces **Affine-Invariant Riemannian Metric Calibrated Cross-Attention (AccA)** to model cross-modal feature geometry, **Geometry-Preserving Bilinear Mapping (GPB)** with Stiefel-constrained optimization to preserve geometric feasibility, and **Text Denoising Key-Value (TDKV)** to enhance the robustness of text guidance under weak instance-level semantics.
 
-To the best of our knowledge, we build the first vision-language benchmark for remote sensing SDGOD, where LMLNet achieves state-of-the-art performance.
+To the best of our knowledge, LMLNet is the first vision-language framework developed for remote sensing SDGOD and achieves state-of-the-art performance in the evaluation settings considered in this study.
 
 ## Dataset
 
-We construct **M³VL**, a **Multi-Scene, Multi-Weather, Multi-Platform Vision-Language Remote Sensing Dataset** for cross-domain remote sensing object detection. M³VL contains **17,059 images**, **363,554 object instances**, and **1,199 unique words** in textual descriptions.
+For the experiments in this study, we construct **M³VL**, a **Multi-Scene, Multi-Weather, Multi-Platform Vision-Language Remote Sensing Dataset** for cross-domain remote sensing object detection. M³VL contains **17,059 images**, **363,554 object instances**, and **1,199 unique words** in textual descriptions.
 
 <p align="center">
   <img src="assets/m3vl_examples.png" width="850">
@@ -59,6 +60,10 @@ We further define four cross-domain evaluation settings:
 
 These settings are designed to reflect practical domain shifts in real-world remote sensing applications.
 
+### Research Scope and Availability
+
+**M³VL** and **DIOR2HRRSD** were prepared specifically for the research and experiments reported in this project; they are not presented as general-purpose benchmarks. Any currently shared materials are provided for research reference and to support the understanding of this work. Their availability and scope may be adjusted as the project evolves and in accordance with the licenses of the source datasets.
+
 ## References
 
 [1] D. Lam, R. Kuzma, K. McGee, S. Dooley, M. Laielli, M. Klaric, Y. Bulatov, and B. McCord, “xView: Objects in Context in Overhead Imagery,” arXiv:1802.07856, 2018.
@@ -82,3 +87,7 @@ Citation information will be updated after publication.
 ## License
 
 The license will be updated before the official release.
+
+## Acknowledgements
+
+We sincerely thank the Editor and the anonymous reviewers for their careful evaluation and constructive comments, which have helped us substantially improve this work.

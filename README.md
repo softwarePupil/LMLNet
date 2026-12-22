@@ -5,8 +5,6 @@ This repository provides the official implementation of **LMLNet**, a Language-G
 ## News
 
 - **2026-09-03**: We announce **DIOR2HRRSD**, a new dataset prepared for the experiments in this study. The dataset is available on [Baidu Netdisk](https://pan.baidu.com/s/165BOOvu5yW4Tcxnk6gaG7A?pwd=a1ey).
-- **2026-06-15**: The project codes are available at the links below:
-  - **code**: [Baidu Netdisk](https://pan.baidu.com/s/1Ej0QyyX6PqY1-OrVpbcveA?pwd=m3vl)
 
 ## Abstract
 
